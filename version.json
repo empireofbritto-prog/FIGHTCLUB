@@ -1,7 +1,7 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.0",
   "name": "𝐂ʟᴜʙʙʏ 𝐊ɪʟʟᴀ 𝐄ᴅɪᴛɪᴏɴ 2.0",
-  "notes": "Official Release v2.3.0 - Auto-join helper bots from helper.txt & silent auto-updater",
-  "download_url": "https://github.com/empireofbritto-prog/FIGHTCLUB/releases/download/v2.3.0/Setup.exe",
+  "notes": "Official Release v2.4.0 - Helper bot struggle fallback, reliable overwrite installer & helper.txt sync",
+  "download_url": "https://github.com/empireofbritto-prog/FIGHTCLUB/releases/download/v2.4.0/Setup.exe",
   "asset_name": "𝐂ʟᴜʙʙʏ 𝐊ɪʟʟᴀ 𝐄ᴅɪᴛɪᴏɴ Setup.exe"
 }
